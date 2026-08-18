@@ -1,0 +1,10 @@
+# Copy this file to local.properties (gitignored) and fill in real values.
+# Android Studio auto-generates sdk.dir; only add these two lines yourself:
+
+# sdk.dir=/path/to/Android/sdk
+
+# --- Release signing (only needed when building a signed release build) ---
+RELEASE_STORE_FILE=/absolute/path/to/fanni-mowathaq-release.jks
+RELEASE_STORE_PASSWORD=your_keystore_password
+RELEASE_KEY_ALIAS=fanni-mowathaq
+RELEASE_KEY_PASSWORD=your_key_password
