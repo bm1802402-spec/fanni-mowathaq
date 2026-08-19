@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "584559203687",
+    "project_id": "fanni-mowathaq",
+    "storage_bucket": "fanni-mowathaq.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:584559203687:android:1091fa98c6e6aecf184bc2",
+        "android_client_info": {
+          "package_name": "com.fannimowathaq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBo5HZw6KUJyncdiP3PAephWSpGtoM5o3k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
